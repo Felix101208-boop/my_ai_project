@@ -2,3 +2,5 @@ streamlit
 openai
 Pillow
 python-dotenv
+plotly
+pandas

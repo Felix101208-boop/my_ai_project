@@ -1,0 +1,26 @@
+[
+  {
+    "name": "睡眠",
+    "hours": 8,
+    "category": "睡眠",
+    "created_at": "2025-12-23 07:16"
+  },
+  {
+    "name": "跑步",
+    "hours": 1.5,
+    "category": "運動",
+    "created_at": "2025-12-23 07:17"
+  },
+  {
+    "name": "工作",
+    "hours": 6.0,
+    "category": "工作",
+    "created_at": "2025-12-23 07:18"
+  },
+  {
+    "name": "游戲",
+    "hours": 1.5,
+    "category": "休閒",
+    "created_at": "2025-12-23 07:19"
+  }
+]
